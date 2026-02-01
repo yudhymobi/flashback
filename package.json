@@ -1,0 +1,20 @@
+{
+  "name": "flashplay",
+  "version": "1.0.0",
+  "description": "Movie Trailer Website",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "cors": "^2.8.5",
+    "dotenv": "^10.0.0",
+    "express": "^4.17.1",
+    "jsdom": "^26.1.0",
+    "node-fetch": "^2.6.1"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
